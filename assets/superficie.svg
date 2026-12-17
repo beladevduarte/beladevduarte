@@ -139,15 +139,14 @@
   <div xmlns="http://www.w3.org/1999/xhtml" class="palco">
     <style>
       .palco{position:relative;width:1200px;height:392px;overflow:hidden;perspective:340px;perspective-origin:50% 0%;
-        -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 88%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 34%,#000 88%,transparent 100%)}
+        -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 90%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 16%,#000 90%,transparent 100%)}
       .crawl{position:absolute;left:50%;bottom:0;width:640px;margin-left:-320px;transform-origin:50% 100%;
         font-family:'Franklin Gothic Medium', 'Franklin Gothic', 'News Gothic MT', 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif;font-weight:700;color:#feda4a;font-size:31px;line-height:1.38;text-align:justify;
-        transform:rotateX(26deg) translateY(100%);animation:sobe 64s linear infinite}
+        transform:rotateX(26deg) translateY(100%);animation:sobe 64s linear -5s infinite}
       .crawl .ep{text-align:center;font-size:27px;letter-spacing:.08em;margin:0}
       .crawl .tt{text-align:center;font-size:52px;letter-spacing:.05em;margin:.05em 0 .75em}
       .crawl p{margin:0 0 1.1em}
       @keyframes sobe{from{transform:rotateX(26deg) translateY(100%)}to{transform:rotateX(26deg) translateY(-240%)}}
-      @media (prefers-reduced-motion: reduce){.crawl{animation:none;transform:rotateX(26deg) translateY(48%)}}
     </style>
     <div class="crawl">
       <p class="ep">EPISÓDIO XXVI</p>
