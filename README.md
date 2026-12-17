@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/superficie.svg" width="100%" alt="Welcome to Isabela's Universe. Isabela Duarte, desenvolvedora full stack: cibersegurança, IA e tecnologia para a vida. Uma baleia nada sob dois sóis e o canto dela vira uma rede neural." />
+<img src="assets/superficie.svg" width="100%" alt="Welcome to Isabela's Universe. Isabela Duarte, desenvolvedora full stack: cibersegurança, IA e oceano. Letreiro no espaço contando a carreira, com dois sóis no horizonte." />
 
 <br />
 

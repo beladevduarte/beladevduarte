@@ -553,7 +553,7 @@ ${style}
 
 /* ------------------------------------------------------------ abertura: espaço em cima, mar embaixo */
 function abertura() {
-  const W = 1200, H = 1010, SEA = 610, r = rng(99);
+  const W = 1200, H = 640, SEA = 616, r = rng(99);
 
   // céu estrelado, sem estrela atrás de texto
   let stars = '';
@@ -577,7 +577,7 @@ function abertura() {
   const paragrafos = [
     'Numa galáxia de APIs vulneráveis, uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz: Hackers do Bem, Cisco Ethical Hacker e OWASP.',
     'Em C#/.NET e Angular, levou uma API até a produção com 170 testes automatizados e fechou, uma a uma, as 13 brechas encontradas no pentest.',
-    'Agora ergue um SOC, um atlas de ameaças e um escudo para APIs, enquanto aponta um olho para o oceano, onde uma baleia canta em 20 Hz....',
+    'Agora ergue um SOC, um atlas de ameaças e um escudo para APIs, enquanto monitora a vida no oceano com dados reais....',
   ];
   const crawl = `
 <foreignObject x="0" y="58" width="${W}" height="392">
@@ -682,7 +682,7 @@ function abertura() {
       <animate attributeName="opacity" values=".35;.8;.35" dur="${6 + i}s" repeatCount="indefinite"/></path>`).join('');
 
   return `
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc("Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 170 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e um olho para o oceano. Embaixo, no mar, uma baleia canta, o canto vira espectrograma e rede neural, e um firewall bloqueia um pacote malicioso num cabo submarino.")}">
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc("Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 170 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e monitora o oceano. Embaixo, o nome dela no horizonte, com dois sóis se pondo.")}">
 ${style}
 <defs>
   <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
@@ -731,31 +731,8 @@ ${crawl}
   <text x="56" y="588" class="sans" font-size="19" fill="${C.soft}">Desenvolvedora full stack · <tspan fill="${C.g}">cibersegurança</tspan> · <tspan fill="${C.cyan}">IA</tspan> · <tspan fill="${C.pink}">oceano</tspan></text>
 </g>
 
-<rect y="${SEA}" width="${W}" height="${H - SEA}" fill="url(#mar)"/>
-${rays}
-${[0, 1, 2, 3].map((i) => `<path d="M${925 + i * 6} ${SEA + 8 + i * 9} H${1030 - i * 8}" stroke="${C.sun}" stroke-opacity="${0.5 - i * 0.1}" stroke-width="2"><animate attributeName="stroke-opacity" values="${0.5 - i * 0.1};.08;${0.5 - i * 0.1}" dur="${2 + i * 0.6}s" repeatCount="indefinite"/></path>`).join('')}
-${wave(SEA, 5, '#9fd6f0', 0.8, 5, 2)}${wave(SEA + 8, 4, '#9fd6f0', 0.25, 7, 1.5)}
-${particles(r, 60, [0, SEA + 20, 1090, H - SEA - 90], [C.cyan, C.lilac, C.pink, C.ink], 50)}
-<g clip-path="url(#agua)">${bits}</g>
-
-${[[SEA, '0 m'], [SEA + 100, '50 m'], [SEA + 200, '200 m'], [SEA + 300, '1000 m']].map(([y, t]) => `<path d="M14 ${y} H26" stroke="${C.dim}"/><text x="30" y="${y + 4}" class="mono" font-size="10" fill="${C.dim}">${t}</text>`).join('')}
-
-<g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;24 -10;0 0" dur="12s" repeatCount="indefinite"/>
-  <g transform="translate(560 662) scale(1.1)">${whale('b')}</g>
-</g>
-${[0, 1, 2].map((i) => `<path d="M574 676 q22 -30 0 -60" fill="none" stroke="${C.lilac}" stroke-width="2" opacity="0" transform="translate(0 30)">
-  <animate attributeName="opacity" values="0;.8;0" dur="3s" begin="${i}s" repeatCount="indefinite"/>
-  <animateTransform attributeName="transform" type="translate" values="0 30;34 30" dur="3s" begin="${i}s" repeatCount="indefinite"/></path>`).join('')}
-${spec}
-<text x="${sx}" y="${sy + 20}" class="mono" font-size="10.5" fill="${C.lilac}">canto · 20 Hz – 4 kHz</text>
-${net}
-<text x="${nx0 - 4}" y="${ny + 98}" class="mono" font-size="10.5" fill="${C.cyan}">rede neural escutando</text>
-${jelly(700, 900, 0.6, C.pink, 0)}${jelly(560, 880, 0.45, C.lilac, 1.2)}
-
-<path d="M0 ${H - 26} C160 ${H - 40} 300 ${H - 18} 480 ${H - 30} C660 ${H - 42} 820 ${H - 16} 1000 ${H - 30} C1100 ${H - 38} 1160 ${H - 26} 1200 ${H - 30} V${H} H0 Z" fill="#0b0812"/>
-${cabo}
-${terminal}
+<path d="M0 ${SEA} H${W}" stroke="${C.lilac}" stroke-opacity=".5"/>
+<rect y="${SEA}" width="${W}" height="${H - SEA}" fill="#0b0812"/>
 </g>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${C.line}"/>
 </svg>`;
