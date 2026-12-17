@@ -553,14 +553,14 @@ ${style}
 
 /* ------------------------------------------------------------ abertura: espaço em cima, mar embaixo */
 function abertura() {
-  const W = 1200, H = 640, SEA = 616, r = rng(99);
+  const W = 1200, H = 1060, SEA = 610, HZ = 668, HB = 1010, r = rng(99);
 
   // céu estrelado, sem estrela atrás de texto
   let stars = '';
   for (let i = 0; i < 260; i++) {
     const x = f1(r() * W), y = f1(r() * (SEA - 10));
     if (x > 200 && x < 1000 && y > 64 && y < 470) continue; // letreiro
-    if (x < 780 && y > 470 && y < 600) continue; // nome
+    if (x < 960 && y > 470 && y < 680) continue; // nome
     if (x > 880 && x < 1090 && y > 500) continue; // sóis
     if (y < 64 && x > 280 && x < 920) continue; // frase de abertura
     const d = f1(2 + r() * 4);
@@ -609,7 +609,7 @@ function abertura() {
   };
 
   // canto da baleia -> espectrograma -> rede neural
-  const sx = 620, sy = 800;
+  const sx = 430, sy = 790;
   let spec = '';
   for (let i = 0; i < 24; i++) {
     const hs = Array.from({ length: 6 }, () => f1(6 + r() * 66)); hs.push(hs[0]);
@@ -661,13 +661,13 @@ function abertura() {
   <text x="${FX}" y="${CY - 32}" text-anchor="middle" class="mono" font-size="10.5" fill="${C.g}">firewall</text>
   <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.7;.74;.95;1" dur="7s" repeatCount="indefinite"/>
     <text x="${FX - 30}" y="${CY - 32}" text-anchor="end" class="mono" font-size="10.5" fill="${C.pink}">bloqueado: 45.83.x.x</text></g>
-  <text x="${W - 24}" y="${CY + 34}" text-anchor="end" class="mono" font-size="10.5" fill="${C.dim}">cabo submarino · por eles passa quase todo o tráfego entre continentes</text>`;
+  <text x="${W - 24}" y="${CY + 34}" text-anchor="end" class="mono" font-size="10.5" fill="${C.dim}">link de dados · tráfego monitorado em tempo real</text>`;
 
   const term = [
-    ['$', 'sonar --scan --cabo atlantico-sul', C.ink],
-    ['[+]', 'baleia-jubarte · canto entre 20 Hz e 4 kHz', C.cyan],
-    ['[+]', 'rede neural: faixa de frequência confirmada', C.lilac],
-    ['[!]', 'pacote malicioso no cabo · firewall bloqueou', C.pink],
+    ['$', 'scan --rede galaxia.local --monitorar', C.ink],
+    ['[+]', 'sinal captado · faixa de 20 Hz a 4 kHz', C.cyan],
+    ['[+]', 'rede neural: padrão do sinal confirmado', C.lilac],
+    ['[!]', 'pacote malicioso no link · firewall bloqueou', C.pink],
   ];
   const TX = 56, TY = 836;
   const terminal = `
@@ -701,38 +701,55 @@ ${style}
     <stop offset="0" stop-color="#bfe8ff" stop-opacity=".10"/><stop offset="1" stop-color="#bfe8ff" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="halo"><stop offset="0" stop-color="${C.sun}" stop-opacity=".55"/><stop offset="1" stop-color="${C.sun}" stop-opacity="0"/></radialGradient>
-  <clipPath id="acima"><rect width="${W}" height="${SEA}"/></clipPath>
+  <clipPath id="acima"><rect width="${W}" height="${HZ}"/></clipPath>
+  <clipPath id="baixo"><rect y="${HZ + 4}" width="${W}" height="${H - HZ}"/></clipPath>
+  <linearGradient id="espaco" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120c22"/><stop offset=".5" stop-color="#070a16"/><stop offset="1" stop-color="#04050b"/></linearGradient>
+  <linearGradient id="nome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eaf2f6"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient>
   <clipPath id="letreiro"><rect x="0" y="62" width="${W}" height="420"/></clipPath>
   <clipPath id="tudo"><rect width="${W}" height="${H}" rx="18"/></clipPath>
-  ${glowFilter('gw', 3)}${glowFilter('gs', 6)}
+  ${glowFilter('gw', 3)}${glowFilter('gs', 6)}${glowFilter('gn', 10)}
 </defs>
 <g clip-path="url(#tudo)">
-<rect width="${W}" height="${SEA}" fill="url(#ceu)"/>
-<rect width="${W}" height="${SEA}" fill="url(#nebula)"/>
-<rect width="${W}" height="${SEA}" fill="url(#poente)"/>
+<rect width="${W}" height="${HZ}" fill="url(#ceu)"/>
+<rect width="${W}" height="${HZ}" fill="url(#nebula)"/>
+<rect width="${W}" height="${HZ}" fill="url(#poente)"/>
 ${stars}${shooting}
 
 <text x="${W / 2}" y="44" text-anchor="middle" font-family="${FONTE}" font-size="20" fill="#4bd5ee">Há pouco tempo, numa rede não tão distante....</text>
 ${crawl}
 
 <g clip-path="url(#acima)">
-  <circle cx="975" cy="${SEA - 6}" r="95" fill="url(#halo)"/>
-  <circle cx="960" cy="${SEA - 14}" r="27" fill="${C.sun}" filter="url(#gs)"><animate attributeName="cy" values="${SEA - 14};${SEA - 4};${SEA - 14}" dur="20s" repeatCount="indefinite"/></circle>
-  <circle cx="1024" cy="${SEA - 34}" r="15" fill="${C.pink}" filter="url(#gs)"><animate attributeName="cy" values="${SEA - 34};${SEA - 20};${SEA - 34}" dur="20s" repeatCount="indefinite"/></circle>
+  <circle cx="975" cy="${HZ - 6}" r="95" fill="url(#halo)"/>
+  <circle cx="960" cy="${HZ - 14}" r="27" fill="${C.sun}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 14};${HZ - 4};${HZ - 14}" dur="20s" repeatCount="indefinite"/></circle>
+  <circle cx="1024" cy="${HZ - 34}" r="15" fill="${C.pink}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 34};${HZ - 20};${HZ - 34}" dur="20s" repeatCount="indefinite"/></circle>
 </g>
 
 <g class="in" style="animation-delay:.3s">
-  <text x="56" y="492" class="mono" font-size="13" fill="${C.cyan}" letter-spacing="2">WELCOME TO ISABELA'S UNIVERSE <tspan fill="${C.dim}">· MAY THE CODE BE WITH YOU</tspan></text>
+  <text x="58" y="500" class="mono" font-size="14" fill="${C.cyan}" letter-spacing="2">WELCOME TO ISABELA'S UNIVERSE <tspan fill="${C.dim}">· MAY THE CODE BE WITH YOU</tspan></text>
 </g>
 <g class="in" style="animation-delay:.6s">
-  <text x="52" y="552" class="sans" font-size="62" font-weight="700" fill="${C.ink}" letter-spacing="-1.5">Isabela Duarte</text>
+  <text x="50" y="600" class="sans" font-size="104" font-weight="800" fill="url(#nome)" letter-spacing="-3" filter="url(#gn)">Isabela Duarte</text>
+  <rect x="56" y="618" width="0" height="3" rx="1.5" fill="${C.lilac}" filter="url(#gw)"><animate attributeName="width" from="0" to="300" begin="1s" dur=".6s" fill="freeze"/></rect>
 </g>
 <g class="in" style="animation-delay:.9s">
-  <text x="56" y="588" class="sans" font-size="19" fill="${C.soft}">Desenvolvedora full stack · <tspan fill="${C.g}">cibersegurança</tspan> · <tspan fill="${C.cyan}">IA</tspan> · <tspan fill="${C.pink}">oceano</tspan></text>
+  <text x="58" y="652" class="sans" font-size="23" fill="${C.soft}">Desenvolvedora full stack · <tspan fill="${C.g}">cibersegurança</tspan> · <tspan fill="${C.cyan}">IA</tspan> · <tspan fill="${C.pink}">oceano</tspan></text>
 </g>
 
-<path d="M0 ${SEA} H${W}" stroke="${C.lilac}" stroke-opacity=".5"/>
-<rect y="${SEA}" width="${W}" height="${H - SEA}" fill="#0b0812"/>
+<rect y="${HZ}" width="${W}" height="${H - HZ}" fill="url(#espaco)"/>
+<path d="M0 ${HZ} H${W}" stroke="${C.lilac}" stroke-opacity=".55"/>
+${particles(r, 90, [0, HZ + 10, 1090, H - HZ - 110], [C.cyan, C.lilac, C.pink, C.ink], 30)}
+<g clip-path="url(#baixo)"><g transform="translate(0 50)">${bits}</g></g>
+<g transform="translate(0 50)">
+${spec}
+<text x="${sx}" y="${sy + 20}" class="mono" font-size="10.5" fill="${C.lilac}">sinal · 20 Hz – 4 kHz</text>
+<path d="M${sx + 200} ${sy - 34} C${sx + 300} ${sy - 60} ${nx0 - 120} ${ny} ${nx0 - 10} ${ny}" fill="none" stroke="${C.lilac}" stroke-width="1.4" class="flow"/>
+${net}
+<text x="${nx0 - 4}" y="${ny + 98}" class="mono" font-size="10.5" fill="${C.cyan}">rede neural escutando</text>
+${jelly(170, 740, 0.75, C.pink, 0)}${jelly(290, 772, 0.5, C.lilac, 1.2)}
+<path d="M0 ${HB - 26} C160 ${HB - 40} 300 ${HB - 18} 480 ${HB - 30} C660 ${HB - 42} 820 ${HB - 16} 1000 ${HB - 30} C1100 ${HB - 38} 1160 ${HB - 26} 1200 ${HB - 30} V${HB} H0 Z" fill="#0b0812"/>
+${cabo}
+${terminal}
+</g>
 </g>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="${C.line}"/>
 </svg>`;
