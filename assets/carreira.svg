@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Rota da carreira: 2024 – 2025, Marketplace: Recover Farma, e-commerce, pedidos, e atendimento; 2025, Cloud na prática: Bootcamp Code Girls AWS, Lambda, S3, Step Functions, e CloudFormation; mar – set 2026, Full Stack Júnior: contrato PJ, APIs REST, banco de dados, e interface; jun 2026, Hackathon Neural Rose: WeHandle × PUC Campinas, risco de fornecedores, a partir do CNPJ; 2026, API até produção: 170 testes, pentest 13 → 0, JWT, CSP, Docker e CI, em C#/.NET e Angular; 2026, Formada em ADS: Faculdade CEUNSP, Hackers do Bem: Especialista, Cisco Ethical Hacker; dez 2026, Projetos autorais: Ocean Eye, Sentinel SOC,, Threat Atlas e API Shield, tudo em PRs com CI">
+
+<style>
+  .mono{font-family:ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace} .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .in{opacity:0;animation:in .9s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 1.2s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .flow{stroke-dasharray:3 7;animation:flow 1.6s linear infinite} @keyframes flow{to{stroke-dashoffset:-20}}
+  @media (prefers-reduced-motion: reduce){.in{animation:none;opacity:1}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a2236"/><stop offset="1" stop-color="#090611"/></linearGradient>
+  <linearGradient id="rota" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5fd4e8"/><stop offset=".5" stop-color="#b9a4f5"/><stop offset="1" stop-color="#f58ac0"/></linearGradient>
+  <clipPath id="c"><rect width="1200" height="470" rx="14"/></clipPath>
+  
+<filter id="gr" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="4" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="470" fill="url(#bg)"/>
+  <circle cx="518.7" cy="210.1" r="1.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.3s" begin="5.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;5.2 -20" dur="8.3s" begin="5.4s" repeatCount="indefinite"/>
+    </circle><circle cx="415" cy="208.1" r="1.8" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.4s" begin="3.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.2 -20" dur="7.4s" begin="3.7s" repeatCount="indefinite"/>
+    </circle><circle cx="116.3" cy="430.5" r="0.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.8s" begin="0.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-0.2 -20" dur="10.8s" begin="0.3s" repeatCount="indefinite"/>
+    </circle><circle cx="277.2" cy="258.3" r="1.3" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.7s" begin="4.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;5.6 -20" dur="9.7s" begin="4.8s" repeatCount="indefinite"/>
+    </circle><circle cx="778.6" cy="276.9" r="0.9" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.7s" begin="1.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.9 -20" dur="7.7s" begin="1.9s" repeatCount="indefinite"/>
+    </circle><circle cx="510.4" cy="182.7" r="2.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.3s" begin="1.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;5.1 -20" dur="10.3s" begin="1.9s" repeatCount="indefinite"/>
+    </circle><circle cx="1105.7" cy="373.6" r="1.6" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.3s" begin="0.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5.6 -20" dur="8.3s" begin="0.4s" repeatCount="indefinite"/>
+    </circle><circle cx="869" cy="184.3" r="1.9" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.5s" begin="4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;4.8 -20" dur="6.5s" begin="4s" repeatCount="indefinite"/>
+    </circle><circle cx="42.2" cy="11.6" r="0.8" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.2s" begin="4.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3.2 -20" dur="9.2s" begin="4.5s" repeatCount="indefinite"/>
+    </circle><circle cx="1164.9" cy="100.7" r="2" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.8s" begin="1.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-6.9 -20" dur="6.8s" begin="1.5s" repeatCount="indefinite"/>
+    </circle><circle cx="103.7" cy="356.6" r="1.9" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.9s" begin="1.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3.9 -20" dur="7.9s" begin="1.9s" repeatCount="indefinite"/>
+    </circle><circle cx="563.8" cy="369.5" r="1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.1s" begin="3.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -20" dur="6.1s" begin="3.3s" repeatCount="indefinite"/>
+    </circle><circle cx="63.5" cy="261.8" r="2.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.9s" begin="4.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.3 -20" dur="7.9s" begin="4.4s" repeatCount="indefinite"/>
+    </circle><circle cx="236.3" cy="327.7" r="1.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.6s" begin="2.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-6.3 -20" dur="11.6s" begin="2.8s" repeatCount="indefinite"/>
+    </circle><circle cx="820" cy="1.5" r="1.7" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.9s" begin="3.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3.3 -20" dur="9.9s" begin="3.9s" repeatCount="indefinite"/>
+    </circle><circle cx="613.2" cy="398.1" r="1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.1s" begin="2.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.8 -20" dur="8.1s" begin="2.8s" repeatCount="indefinite"/>
+    </circle><circle cx="1092.6" cy="7.8" r="1.8" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.2s" begin="3.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;4.3 -20" dur="10.2s" begin="3.6s" repeatCount="indefinite"/>
+    </circle><circle cx="698.3" cy="308.2" r="1.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11s" begin="2.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-6.2 -20" dur="11s" begin="2.5s" repeatCount="indefinite"/>
+    </circle><circle cx="236.5" cy="113.9" r="1.6" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.1s" begin="2.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6.5 -20" dur="10.1s" begin="2.4s" repeatCount="indefinite"/>
+    </circle><circle cx="355.4" cy="286.6" r="1.3" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.3s" begin="3.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3.9 -20" dur="7.3s" begin="3.4s" repeatCount="indefinite"/>
+    </circle><circle cx="513.6" cy="31.8" r="0.9" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.8s" begin="3.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;5.6 -20" dur="11.8s" begin="3.7s" repeatCount="indefinite"/>
+    </circle><circle cx="538.6" cy="248.4" r="1.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6s" begin="1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2.4 -20" dur="6s" begin="1.8s" repeatCount="indefinite"/>
+    </circle><circle cx="576.2" cy="286.5" r="0.7" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.9s" begin="2.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;4.6 -20" dur="9.9s" begin="2.6s" repeatCount="indefinite"/>
+    </circle><circle cx="721.6" cy="362.4" r="1.9" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.5s" begin="3.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3.8 -20" dur="7.5s" begin="3.2s" repeatCount="indefinite"/>
+    </circle><circle cx="1058.3" cy="101.3" r="1.5" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.6s" begin="4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.9 -20" dur="9.6s" begin="4.2s" repeatCount="indefinite"/>
+    </circle><circle cx="870.9" cy="361.6" r="0.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.2s" begin="4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3.6 -20" dur="11.2s" begin="4.2s" repeatCount="indefinite"/>
+    </circle><circle cx="600.3" cy="447.3" r="1.5" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.3s" begin="5.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.5 -20" dur="10.3s" begin="5.2s" repeatCount="indefinite"/>
+    </circle><circle cx="1126.7" cy="69.2" r="1.6" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.9s" begin="3.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.1 -20" dur="10.9s" begin="3.4s" repeatCount="indefinite"/>
+    </circle><circle cx="147.6" cy="394.3" r="1.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.3s" begin="4.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1 -20" dur="11.3s" begin="4.8s" repeatCount="indefinite"/>
+    </circle><circle cx="526" cy="256" r="1.6" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.8s" begin="4.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;4.2 -20" dur="8.8s" begin="4.7s" repeatCount="indefinite"/>
+    </circle><circle cx="800.4" cy="366.8" r="1.6" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.2s" begin="1.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-0.9 -20" dur="8.2s" begin="1.1s" repeatCount="indefinite"/>
+    </circle><circle cx="489" cy="107.7" r="1.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9s" begin="1.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5.5 -20" dur="9s" begin="1.4s" repeatCount="indefinite"/>
+    </circle><circle cx="1088.1" cy="291" r="1.5" fill="#f58ac0" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.3s" begin="2.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.7 -20" dur="8.3s" begin="2.4s" repeatCount="indefinite"/>
+    </circle><circle cx="106.8" cy="408.3" r="1.6" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.9s" begin="0.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.7 -20" dur="5.9s" begin="0.1s" repeatCount="indefinite"/>
+    </circle><circle cx="14.6" cy="35.7" r="1.3" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.6s" begin="2.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.8 -20" dur="8.6s" begin="2.2s" repeatCount="indefinite"/>
+    </circle><circle cx="95.7" cy="53.2" r="1" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.9s" begin="3.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2.5 -20" dur="11.9s" begin="3.4s" repeatCount="indefinite"/>
+    </circle><circle cx="524.9" cy="358" r="1.6" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7s" begin="0.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6.1 -20" dur="7s" begin="0.7s" repeatCount="indefinite"/>
+    </circle><circle cx="933.7" cy="47.5" r="1.4" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.9s" begin="4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;2.7 -20" dur="8.9s" begin="4.2s" repeatCount="indefinite"/>
+    </circle><circle cx="655.3" cy="121.7" r="1.9" fill="#5fd4e8" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.2s" begin="5.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.5 -20" dur="9.2s" begin="5.5s" repeatCount="indefinite"/>
+    </circle><circle cx="988.7" cy="465.6" r="2" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.3s" begin="4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.5 -20" dur="5.3s" begin="4s" repeatCount="indefinite"/>
+    </circle>
+  <path d="M40 235 H1160" stroke="url(#rota)" stroke-width="2" stroke-opacity=".7"/>
+  <circle cx="40" cy="235" r="5" fill="#eaf2f6" filter="url(#gr)">
+    <animate attributeName="cx" values="40;1160" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  
+<g class="in" style="animation-delay:0.4s">
+  <path d="M96 190 V227" stroke="#a9bccb" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="16" y="40" width="196" height="150" rx="10" fill="#08101b" stroke="#a9bccb" stroke-opacity=".45"/>
+  <text x="30" y="66" class="mono" font-size="11" letter-spacing="1" fill="#a9bccb">2024 – 2025</text>
+  <text x="30" y="92" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Marketplace</text>
+  <text x="30" y="120" class="sans" font-size="12" fill="#a9bccb">Recover Farma</text><text x="30" y="139" class="sans" font-size="12" fill="#a9bccb">e-commerce, pedidos</text><text x="30" y="158" class="sans" font-size="12" fill="#a9bccb">e atendimento</text>
+</g>
+<circle cx="96" cy="235" r="7" fill="#05080f" stroke="#a9bccb" stroke-width="2"/>
+<circle cx="96" cy="235" r="3" fill="#a9bccb" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="0s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:0.8s">
+  <path d="M264 243 V281" stroke="#f6c97a" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="166" y="281" width="196" height="150" rx="10" fill="#08101b" stroke="#f6c97a" stroke-opacity=".45"/>
+  <text x="180" y="307" class="mono" font-size="11" letter-spacing="1" fill="#f6c97a">2025</text>
+  <text x="180" y="333" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Cloud na prática</text>
+  <text x="180" y="361" class="sans" font-size="12" fill="#a9bccb">Bootcamp Code Girls AWS</text><text x="180" y="380" class="sans" font-size="12" fill="#a9bccb">Lambda, S3, Step Functions</text><text x="180" y="399" class="sans" font-size="12" fill="#a9bccb">e CloudFormation</text>
+</g>
+<circle cx="264" cy="235" r="7" fill="#05080f" stroke="#f6c97a" stroke-width="2"/>
+<circle cx="264" cy="235" r="3" fill="#f6c97a" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="1s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:1.1s">
+  <path d="M432 190 V227" stroke="#3fe08e" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="334" y="40" width="196" height="150" rx="10" fill="#08101b" stroke="#3fe08e" stroke-opacity=".45"/>
+  <text x="348" y="66" class="mono" font-size="11" letter-spacing="1" fill="#3fe08e">MAR – SET 2026</text>
+  <text x="348" y="92" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Full Stack Júnior</text>
+  <text x="348" y="120" class="sans" font-size="12" fill="#a9bccb">contrato PJ</text><text x="348" y="139" class="sans" font-size="12" fill="#a9bccb">APIs REST, banco de dados</text><text x="348" y="158" class="sans" font-size="12" fill="#a9bccb">e interface</text>
+</g>
+<circle cx="432" cy="235" r="7" fill="#05080f" stroke="#3fe08e" stroke-width="2"/>
+<circle cx="432" cy="235" r="3" fill="#3fe08e" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="2s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:1.4s">
+  <path d="M600 243 V281" stroke="#b9a4f5" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="502" y="281" width="196" height="150" rx="10" fill="#08101b" stroke="#b9a4f5" stroke-opacity=".45"/>
+  <text x="516" y="307" class="mono" font-size="11" letter-spacing="1" fill="#b9a4f5">JUN 2026</text>
+  <text x="516" y="333" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Hackathon Neural Rose</text>
+  <text x="516" y="361" class="sans" font-size="12" fill="#a9bccb">WeHandle × PUC Campinas</text><text x="516" y="380" class="sans" font-size="12" fill="#a9bccb">risco de fornecedores</text><text x="516" y="399" class="sans" font-size="12" fill="#a9bccb">a partir do CNPJ</text>
+</g>
+<circle cx="600" cy="235" r="7" fill="#05080f" stroke="#b9a4f5" stroke-width="2"/>
+<circle cx="600" cy="235" r="3" fill="#b9a4f5" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="3s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:1.8s">
+  <path d="M768 190 V227" stroke="#f58ac0" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="670" y="40" width="196" height="150" rx="10" fill="#08101b" stroke="#f58ac0" stroke-opacity=".45"/>
+  <text x="684" y="66" class="mono" font-size="11" letter-spacing="1" fill="#f58ac0">2026</text>
+  <text x="684" y="92" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">API até produção</text>
+  <text x="684" y="120" class="sans" font-size="12" fill="#a9bccb">170 testes, pentest 13 → 0</text><text x="684" y="139" class="sans" font-size="12" fill="#a9bccb">JWT, CSP, Docker e CI</text><text x="684" y="158" class="sans" font-size="12" fill="#a9bccb">em C#/.NET e Angular</text>
+</g>
+<circle cx="768" cy="235" r="7" fill="#05080f" stroke="#f58ac0" stroke-width="2"/>
+<circle cx="768" cy="235" r="3" fill="#f58ac0" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="4s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:2.1s">
+  <path d="M936 243 V281" stroke="#5fd4e8" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="838" y="281" width="196" height="150" rx="10" fill="#08101b" stroke="#5fd4e8" stroke-opacity=".45"/>
+  <text x="852" y="307" class="mono" font-size="11" letter-spacing="1" fill="#5fd4e8">2026</text>
+  <text x="852" y="333" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Formada em ADS</text>
+  <text x="852" y="361" class="sans" font-size="12" fill="#a9bccb">Faculdade CEUNSP</text><text x="852" y="380" class="sans" font-size="12" fill="#a9bccb">Hackers do Bem: Especialista</text><text x="852" y="399" class="sans" font-size="12" fill="#a9bccb">Cisco Ethical Hacker</text>
+</g>
+<circle cx="936" cy="235" r="7" fill="#05080f" stroke="#5fd4e8" stroke-width="2"/>
+<circle cx="936" cy="235" r="3" fill="#5fd4e8" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="5s" repeatCount="indefinite"/>
+</circle>
+<g class="in" style="animation-delay:2.5s">
+  <path d="M1104 190 V227" stroke="#3fe08e" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <rect x="988" y="40" width="196" height="150" rx="10" fill="#08101b" stroke="#3fe08e" stroke-opacity=".45"/>
+  <text x="1002" y="66" class="mono" font-size="11" letter-spacing="1" fill="#3fe08e">DEZ 2026</text>
+  <text x="1002" y="92" class="sans" font-size="15" font-weight="700" fill="#eaf2f6">Projetos autorais</text>
+  <text x="1002" y="120" class="sans" font-size="12" fill="#a9bccb">Ocean Eye, Sentinel SOC,</text><text x="1002" y="139" class="sans" font-size="12" fill="#a9bccb">Threat Atlas e API Shield</text><text x="1002" y="158" class="sans" font-size="12" fill="#a9bccb">tudo em PRs com CI</text>
+</g>
+<circle cx="1104" cy="235" r="7" fill="#05080f" stroke="#3fe08e" stroke-width="2"/>
+<circle cx="1104" cy="235" r="3" fill="#3fe08e" opacity=".3">
+  <animate attributeName="opacity" values=".3;1;.3" dur="7s" begin="6s" repeatCount="indefinite"/>
+</circle>
+  <text x="1160" y="454" text-anchor="end" class="mono" font-size="11" fill="#6d8496">próxima parada: o seu time →</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="469" rx="14" fill="none" stroke="#1d3346"/>
+</svg>

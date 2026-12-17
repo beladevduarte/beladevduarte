@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-label="−500 m, zona crepuscular: Minha missão">
+
+<style>
+  .mono{font-family:ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace} .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .in{opacity:0;animation:in .9s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 1.2s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .flow{stroke-dasharray:3 7;animation:flow 1.6s linear infinite} @keyframes flow{to{stroke-dashoffset:-20}}
+  @media (prefers-reduced-motion: reduce){.in{animation:none;opacity:1}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a1b2e"/><stop offset="1" stop-color="#08111d"/></linearGradient>
+  <radialGradient id="isca"><stop offset="0" stop-color="#f58ac0" stop-opacity=".55"/><stop offset="1" stop-color="#f58ac0" stop-opacity="0"/></radialGradient>
+  <clipPath id="c"><rect width="1200" height="120" rx="14"/></clipPath>
+  
+<filter id="gb" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="1200" height="120" fill="url(#bg)"/>
+  <g><animateTransform attributeName="transform" type="translate" values="420 0;-40 0" dur="16s" repeatCount="indefinite"/>
+      <path transform="translate(870.4 80.7) scale(0.6)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(859.7 28.5) scale(0.8)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(875.2 56.8) scale(1)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(796.7 81.3) scale(0.9)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(865.7 23.1) scale(0.7)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(808.1 90.1) scale(0.6)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(880.8 77) scale(0.6)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(763 82.3) scale(0.6)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(803.6 31.4) scale(0.7)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(918.7 40.7) scale(0.5)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(895.8 46.1) scale(0.7)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(917.7 42.7) scale(0.7)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(794.8 88.1) scale(0.9)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(900.6 60.9) scale(0.9)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(863.9 32.6) scale(0.8)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/><path transform="translate(852.4 46) scale(0.9)" d="M0 0 C6 -5 16 -5 22 0 C16 5 6 5 0 0 Z M22 0 L30 -5 L30 5 Z" fill="#5fd4e8" fill-opacity=".55"/></g>
+  <path d="M36 28 V92" stroke="#f58ac0" stroke-width="2"/>
+  <text x="54" y="46" class="mono" font-size="13" letter-spacing="2" fill="#f58ac0">−500 m · ZONA CREPUSCULAR</text>
+  <text x="53" y="86" class="sans" font-size="34" font-weight="700" fill="#eaf2f6">Minha missão</text>
+  <text x="306" y="84" class="mono" font-size="13" fill="#6d8496"><tspan fill="#3fe08e">$</tspan> echo $MISSAO</text><rect x="416" y="72" width="7" height="14" fill="#3fe08e" class="blink"/>
+</g>
+<rect x=".5" y=".5" width="1199" height="119" rx="14" fill="none" stroke="#1d3346"/>
+</svg>

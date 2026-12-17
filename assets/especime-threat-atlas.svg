@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="Threat Atlas (Medusa reticulata): habitat: oito fontes públicas de ameaças; comportamento: liga IOCs num grafo, explica o risco, mapeia ATT&amp;CK e exporta STIX 2.1">
+
+<style>
+  .mono{font-family:ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace} .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .serif{font-family:Georgia, 'Times New Roman', serif}
+  .in{opacity:0;animation:in .9s ease forwards}
+  @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 1.2s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .flow{stroke-dasharray:3 7;animation:flow 1.6s linear infinite} @keyframes flow{to{stroke-dashoffset:-20}}
+  @media (prefers-reduced-motion: reduce){.in{animation:none;opacity:1}}
+</style>
+<defs>
+  <linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1a12"/><stop offset="1" stop-color="#04060c"/></linearGradient>
+  <radialGradient id="luz"><stop offset="0" stop-color="#f6c97a" stop-opacity=".6"/><stop offset="1" stop-color="#f6c97a" stop-opacity="0"/></radialGradient>
+  <clipPath id="painel"><rect x="1" y="1" width="228" height="358" rx="13"/></clipPath>
+  
+<filter id="gw" x="-100%" y="-100%" width="300%" height="300%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect x=".5" y=".5" width="599" height="359" rx="14" fill="#070c14" stroke="#1d3346"/>
+<g clip-path="url(#painel)">
+  <rect width="230" height="360" fill="url(#agua)"/>
+  <circle cx="129.1" cy="129.6" r="0.7" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.3s" begin="0s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5.7 -20" dur="5.3s" begin="0s" repeatCount="indefinite"/>
+    </circle><circle cx="80.8" cy="201" r="2" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.3s" begin="1.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.7 -20" dur="10.3s" begin="1.7s" repeatCount="indefinite"/>
+    </circle><circle cx="127.8" cy="131.5" r="1.5" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.9s" begin="3.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-0.9 -20" dur="5.9s" begin="3.9s" repeatCount="indefinite"/>
+    </circle><circle cx="149.5" cy="122.1" r="0.8" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.8s" begin="0.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.6 -20" dur="7.8s" begin="0.5s" repeatCount="indefinite"/>
+    </circle><circle cx="9.2" cy="22.1" r="1.1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.6s" begin="4.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-3.9 -20" dur="7.6s" begin="4.3s" repeatCount="indefinite"/>
+    </circle><circle cx="83.3" cy="105.9" r="1.7" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.7s" begin="0.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.3 -20" dur="8.7s" begin="0.5s" repeatCount="indefinite"/>
+    </circle><circle cx="94.5" cy="42.6" r="0.9" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.5s" begin="0.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.6 -20" dur="11.5s" begin="0.7s" repeatCount="indefinite"/>
+    </circle><circle cx="173.1" cy="57.6" r="0.8" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.3s" begin="6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3.7 -20" dur="11.3s" begin="6s" repeatCount="indefinite"/>
+    </circle><circle cx="29.4" cy="135.7" r="0.7" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5.1 -20" dur="6s" begin="1.5s" repeatCount="indefinite"/>
+    </circle><circle cx="158.7" cy="299.4" r="2.1" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.8s" begin="4.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;5.7 -20" dur="7.8s" begin="4.2s" repeatCount="indefinite"/>
+    </circle><circle cx="146.5" cy="252.6" r="1.7" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="8.8s" begin="4.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0.5 -20" dur="8.8s" begin="4.7s" repeatCount="indefinite"/>
+    </circle><circle cx="193.1" cy="97.5" r="1.6" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.2s" begin="3.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-1.3 -20" dur="7.2s" begin="3.8s" repeatCount="indefinite"/>
+    </circle><circle cx="25.6" cy="26.1" r="1.8" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.5s" begin="4.7s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2 -20" dur="11.5s" begin="4.7s" repeatCount="indefinite"/>
+    </circle><circle cx="207.7" cy="325.1" r="0.8" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.9s" begin="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.3 -20" dur="5.9s" begin="3s" repeatCount="indefinite"/>
+    </circle><circle cx="85.5" cy="62.7" r="1.6" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.3s" begin="5.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6.4 -20" dur="7.3s" begin="5.1s" repeatCount="indefinite"/>
+    </circle><circle cx="130.9" cy="14" r="0.7" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.4s" begin="5.1s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.1 -20" dur="6.4s" begin="5.1s" repeatCount="indefinite"/>
+    </circle><circle cx="197.4" cy="271" r="2" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="5.2s" begin="5.3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3.4 -20" dur="5.2s" begin="5.3s" repeatCount="indefinite"/>
+    </circle><circle cx="14.7" cy="42" r="0.6" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.1s" begin="2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.9 -20" dur="6.1s" begin="2s" repeatCount="indefinite"/>
+    </circle><circle cx="86.5" cy="33.9" r="1.4" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="11.8s" begin="5.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;1.4 -20" dur="11.8s" begin="5.6s" repeatCount="indefinite"/>
+    </circle><circle cx="189.3" cy="4" r="1" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.5s" begin="0.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0.3 -20" dur="10.5s" begin="0.8s" repeatCount="indefinite"/>
+    </circle><circle cx="142.4" cy="273.4" r="0.9" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="10.3s" begin="2.5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;6.8 -20" dur="10.3s" begin="2.5s" repeatCount="indefinite"/>
+    </circle><circle cx="119.9" cy="49.9" r="1.7" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="7.1s" begin="5s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-2.1 -20" dur="7.1s" begin="5s" repeatCount="indefinite"/>
+    </circle><circle cx="130.7" cy="104.4" r="1.8" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.3s" begin="4.6s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;3.1 -20" dur="6.3s" begin="4.6s" repeatCount="indefinite"/>
+    </circle><circle cx="188" cy="222.2" r="0.8" fill="#f6c97a" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9.8s" begin="3.9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-5.2 -20" dur="9.8s" begin="3.9s" repeatCount="indefinite"/>
+    </circle><circle cx="164.9" cy="10.9" r="2" fill="#b9a4f5" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="9s" begin="1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.9 -20" dur="9s" begin="1.8s" repeatCount="indefinite"/>
+    </circle><circle cx="177.7" cy="323.6" r="2.1" fill="#eaf2f6" opacity="0">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.7s" begin="3s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-4.7 -20" dur="6.7s" begin="3s" repeatCount="indefinite"/>
+    </circle>
+  
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="6s" repeatCount="indefinite"/>
+<path d="M84 114 C74 168 44 170 30 230" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M84 114 C74 168 44 170 30 230;M84 114 C96 168 18 170 30 230;M84 114 C74 168 44 170 30 230" dur="3s" repeatCount="indefinite"/></path>
+      <circle cx="30" cy="230" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="0s" repeatCount="indefinite"/></circle>
+      <text x="37" y="234" class="mono" font-size="9.5" fill="#f6c97a">IP</text><path d="M96 114 C86 168 78 210 64 270" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M96 114 C86 168 78 210 64 270;M96 114 C108 168 52 210 64 270;M96 114 C86 168 78 210 64 270" dur="3.3s" repeatCount="indefinite"/></path>
+      <circle cx="64" cy="270" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle>
+      <text x="71" y="274" class="mono" font-size="9.5" fill="#f6c97a">URL</text><path d="M108 114 C98 168 118 232 104 292" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M108 114 C98 168 118 232 104 292;M108 114 C120 168 92 232 104 292;M108 114 C98 168 118 232 104 292" dur="3.6s" repeatCount="indefinite"/></path>
+      <circle cx="104" cy="292" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="1s" repeatCount="indefinite"/></circle>
+      <text x="111" y="296" class="mono" font-size="9.5" fill="#f6c97a">hash</text><path d="M120 114 C110 168 160 210 146 270" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M120 114 C110 168 160 210 146 270;M120 114 C132 168 134 210 146 270;M120 114 C110 168 160 210 146 270" dur="3.9s" repeatCount="indefinite"/></path>
+      <circle cx="146" cy="270" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle>
+      <text x="153" y="274" class="mono" font-size="9.5" fill="#f6c97a">T1566</text><path d="M132 114 C122 168 192 172 178 232" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M132 114 C122 168 192 172 178 232;M132 114 C144 168 166 172 178 232;M132 114 C122 168 192 172 178 232" dur="4.2s" repeatCount="indefinite"/></path>
+      <circle cx="178" cy="232" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="2s" repeatCount="indefinite"/></circle>
+      <text x="185" y="236" class="mono" font-size="9.5" fill="#f6c97a">CVE</text><path d="M144 114 C134 168 134 154 120 214" fill="none" stroke="#f6c97a" stroke-opacity=".45" stroke-width="1.3"><animate attributeName="d" values="M144 114 C134 168 134 154 120 214;M144 114 C156 168 108 154 120 214;M144 114 C134 168 134 154 120 214" dur="4.5s" repeatCount="indefinite"/></path>
+      <circle cx="120" cy="214" r="4.5" fill="#0b0f18" stroke="#f6c97a" stroke-width="1.5"><animate attributeName="fill" values="#0b0f18;#f6c97a;#0b0f18" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+      <text x="127" y="218" class="mono" font-size="9.5" fill="#f6c97a">ASN</text>
+<g filter="url(#gw)">
+  <path d="M60 108 C60 32 168 32 168 108 C150 118 132 106 114 116 C96 106 78 118 60 108 Z"
+        fill="#f6c97a" fill-opacity=".18" stroke="#f6c97a" stroke-width="1.4"/>
+  <path d="M84 94 C84 58 144 58 144 94" stroke="#f58ac0" stroke-opacity=".7" fill="none"/>
+  <circle cx="114" cy="80" r="9" fill="#f58ac0" fill-opacity=".35"><animate attributeName="r" values="7;11;7" dur="2.4s" repeatCount="indefinite"/></circle>
+</g></g>
+<text x="16" y="322" class="mono" font-size="9.5" fill="#f6c97a">risco 78/100 · explicado</text>
+  <text x="16" y="346" class="mono" font-size="10" fill="#6d8496">profundidade 1000 m</text>
+</g>
+<path d="M229 1 V359" stroke="#1d3346"/>
+<text x="252" y="40" class="mono" font-size="11" letter-spacing="1.5" fill="#f6c97a">ESPÉCIME 03</text>
+<text x="576" y="40" text-anchor="end" class="mono" font-size="11" fill="#6d8496">abrir ↗</text>
+<text x="251" y="80" class="sans" font-size="30" font-weight="700" fill="#eaf2f6">Threat Atlas</text>
+<text x="252" y="104" class="serif" font-style="italic" font-size="15" fill="#f6c97a">Medusa reticulata</text>
+<path d="M252 120 H576" stroke="#1d3346"/>
+<text x="252" y="146" class="mono" font-size="11" fill="#6d8496">habitat</text><text x="252" y="164" class="sans" font-size="14" fill="#a9bccb">oito fontes públicas de ameaças</text><text x="252" y="194" class="mono" font-size="11" fill="#6d8496">comportamento</text><text x="252" y="212" class="sans" font-size="14" fill="#a9bccb">liga IOCs num grafo, explica o risco,</text><text x="252" y="230" class="sans" font-size="14" fill="#a9bccb">mapeia ATT&amp;CK e exporta STIX 2.1</text>
+<rect x="252" y="290" width="60" height="23" rx="11.5" fill="#f6c97a" fill-opacity=".08" stroke="#f6c97a" stroke-opacity=".5"/><text x="282" y="303" text-anchor="middle" class="mono" font-size="11" fill="#f6c97a">Python</text><rect x="319" y="290" width="66" height="23" rx="11.5" fill="#f6c97a" fill-opacity=".08" stroke="#f6c97a" stroke-opacity=".5"/><text x="352" y="303" text-anchor="middle" class="mono" font-size="11" fill="#f6c97a">Angular</text><rect x="392" y="290" width="60" height="23" rx="11.5" fill="#f6c97a" fill-opacity=".08" stroke="#f6c97a" stroke-opacity=".5"/><text x="422" y="303" text-anchor="middle" class="mono" font-size="11" fill="#f6c97a">grafos</text><rect x="459" y="290" width="60" height="23" rx="11.5" fill="#f6c97a" fill-opacity=".08" stroke="#f6c97a" stroke-opacity=".5"/><text x="489" y="303" text-anchor="middle" class="mono" font-size="11" fill="#f6c97a">ATT&amp;CK</text><rect x="252" y="321" width="73" height="23" rx="11.5" fill="#f6c97a" fill-opacity=".08" stroke="#f6c97a" stroke-opacity=".5"/><text x="288.5" y="334" text-anchor="middle" class="mono" font-size="11" fill="#f6c97a">STIX 2.1</text>
+</svg>
