@@ -149,6 +149,7 @@ Entregue em pull requests revisáveis, com Docker Compose, quatro pipelines de C
 - Buscando harmonia entre **criatividade, lógica e segurança digital**.
 - Transformando complexidade em simplicidade, com um toque de Força Jedi.
 - Escrevendo também fora do código: autora de **[O Rio que Lembra](https://www.amazon.com.br/dp/B0HTSDR625)** e **[Quando o Absurdo Vira Rotina](https://www.amazon.com.br/dp/B0HTCFQZN4)**.
+- Tocando **violoncelo** nas horas vagas: a mesma paciência e atenção ao detalhe que levo para o código.
 
 </td>
 <td width="45%">
