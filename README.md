@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/superficie.svg" width="100%" alt="Welcome to Isabela's Universe. Isabela Duarte, desenvolvedora full stack: cibersegurança, IA e oceano. Letreiro no espaço contando a carreira, com dois sóis no horizonte." />
+<img src="assets/superficie.svg" width="100%" alt="Welcome to Isabela's Universe. Isabela Duarte, desenvolvedora full stack: cibersegurança, IA e cloud. Letreiro no espaço contando a carreira, com dois sóis no horizonte." />
 
 <br />
 

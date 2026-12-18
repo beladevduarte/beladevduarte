@@ -727,7 +727,7 @@ ${crawl}
   <rect x="56" y="618" width="0" height="3" rx="1.5" fill="${C.lilac}" filter="url(#gw)"><animate attributeName="width" from="0" to="300" begin="1s" dur=".6s" fill="freeze"/></rect>
 </g>
 <g class="in" style="animation-delay:.9s">
-  <text x="58" y="652" class="sans" font-size="23" fill="${C.soft}">Desenvolvedora full stack · <tspan fill="${C.g}">cibersegurança</tspan> · <tspan fill="${C.cyan}">IA</tspan> · <tspan fill="${C.pink}">oceano</tspan></text>
+  <text x="58" y="652" class="sans" font-size="23" fill="${C.soft}">Desenvolvedora full stack · <tspan fill="${C.g}">cibersegurança</tspan> · <tspan fill="${C.cyan}">IA</tspan> · <tspan fill="${C.pink}">cloud</tspan></text>
 </g>
 
 <rect y="${HZ}" width="${W}" height="${H - HZ}" fill="url(#espaco)"/>
