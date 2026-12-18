@@ -688,7 +688,7 @@ ${style}
   <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#010309"/><stop offset=".6" stop-color="#070c1e"/><stop offset="1" stop-color="#2a1a35"/>
   </linearGradient>
-  <radialGradient id="poente" cx="82%" cy="100%" r="40%">
+  <radialGradient id="poente" gradientUnits="userSpaceOnUse" cx="984" cy="${HZ - 30}" r="430">
     <stop offset="0" stop-color="${C.pink}" stop-opacity=".45"/><stop offset=".5" stop-color="${C.lilac}" stop-opacity=".12"/><stop offset="1" stop-color="${C.lilac}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="nebula" cx="15%" cy="25%" r="35%">
@@ -703,26 +703,21 @@ ${style}
   <radialGradient id="halo"><stop offset="0" stop-color="${C.sun}" stop-opacity=".55"/><stop offset="1" stop-color="${C.sun}" stop-opacity="0"/></radialGradient>
   <clipPath id="acima"><rect width="${W}" height="${HZ}"/></clipPath>
   <clipPath id="baixo"><rect y="${HZ + 4}" width="${W}" height="${H - HZ}"/></clipPath>
-  <linearGradient id="espaco" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120c22"/><stop offset=".5" stop-color="#070a16"/><stop offset="1" stop-color="#04050b"/></linearGradient>
+  <linearGradient id="espaco" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1a35"/><stop offset=".45" stop-color="#0a0a18"/><stop offset="1" stop-color="#04050b"/></linearGradient>
   <linearGradient id="nome" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eaf2f6"/><stop offset="1" stop-color="${C.lilac}"/></linearGradient>
   <clipPath id="letreiro"><rect x="0" y="62" width="${W}" height="420"/></clipPath>
   <clipPath id="tudo"><rect width="${W}" height="${H}" rx="18"/></clipPath>
   ${glowFilter('gw', 3)}${glowFilter('gs', 6)}${glowFilter('gn', 10)}
 </defs>
 <g clip-path="url(#tudo)">
-<rect width="${W}" height="${HZ}" fill="url(#ceu)"/>
+<rect width="${W}" height="${HZ}" fill="url(#ceu)"/><rect y="${HZ - 2}" width="${W}" height="6" fill="#2a1a35"/>
 <rect width="${W}" height="${HZ}" fill="url(#nebula)"/>
-<rect width="${W}" height="${HZ}" fill="url(#poente)"/>
 ${stars}${shooting}
 
 <text x="${W / 2}" y="44" text-anchor="middle" font-family="${FONTE}" font-size="20" fill="#4bd5ee">Há pouco tempo, numa rede não tão distante....</text>
 ${crawl}
 
-<g clip-path="url(#acima)">
-  <circle cx="975" cy="${HZ - 6}" r="95" fill="url(#halo)"/>
-  <circle cx="960" cy="${HZ - 14}" r="27" fill="${C.sun}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 14};${HZ - 4};${HZ - 14}" dur="20s" repeatCount="indefinite"/></circle>
-  <circle cx="1024" cy="${HZ - 34}" r="15" fill="${C.pink}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 34};${HZ - 20};${HZ - 34}" dur="20s" repeatCount="indefinite"/></circle>
-</g>
+
 
 <g class="in" style="animation-delay:.3s">
   <text x="58" y="500" class="mono" font-size="14" fill="${C.cyan}" letter-spacing="2">WELCOME TO ISABELA'S UNIVERSE <tspan fill="${C.dim}">· MAY THE CODE BE WITH YOU</tspan></text>
@@ -736,7 +731,12 @@ ${crawl}
 </g>
 
 <rect y="${HZ}" width="${W}" height="${H - HZ}" fill="url(#espaco)"/>
-<path d="M0 ${HZ} H${W}" stroke="${C.lilac}" stroke-opacity=".55"/>
+<rect width="${W}" height="${H}" fill="url(#poente)"/>
+<g transform="translate(0 -24)">
+  <circle cx="975" cy="${HZ - 6}" r="95" fill="url(#halo)"/>
+  <circle cx="960" cy="${HZ - 14}" r="27" fill="${C.sun}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 14};${HZ - 4};${HZ - 14}" dur="20s" repeatCount="indefinite"/></circle>
+  <circle cx="1024" cy="${HZ - 34}" r="15" fill="${C.pink}" filter="url(#gs)"><animate attributeName="cy" values="${HZ - 34};${HZ - 20};${HZ - 34}" dur="20s" repeatCount="indefinite"/></circle>
+</g>
 ${particles(r, 90, [0, HZ + 10, 1090, H - HZ - 110], [C.cyan, C.lilac, C.pink, C.ink], 30)}
 <g clip-path="url(#baixo)"><g transform="translate(0 50)">${bits}</g></g>
 <g transform="translate(0 50)">
