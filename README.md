@@ -17,12 +17,12 @@
 
 Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento de Sistemas** (CEUNSP), com experiência profissional em aplicações web, APIs REST e integrações, do banco de dados à interface. Trabalho com **C#/.NET, ASP.NET Core, Angular e PostgreSQL**, e também com **Java/Spring Boot, Docker e AWS**.
 
-- Apaixonada por **Cibersegurança**, **IA** e **Engenharia de Nuvem**.
-- Focada em criar sistemas **seguros, escaláveis e inteligentes**.
-- Acredito que a tecnologia pode proteger e impulsionar o futuro, de forma ética e humana.
-- Unindo **Java**, **Spring Boot**, **Machine Learning** e **Cloud** para construir soluções com propósito.
-- Explorando a interseção entre **IA e Segurança**, onde o código encontra a Força.
-- Me interessa o ponto em que a tecnologia protege a vida: segurança de sistemas, **IA aplicada a dados biológicos e de saúde** e **ciência do oceano**.
+**Procuro vaga de desenvolvedora júnior** (full stack, back-end .NET ou segurança de aplicações).
+
+- **Segurança no código:** testo meus próprios sistemas. No [api-gestao-insumos](https://github.com/beladevduarte/api-gestao-insumos), o pentest achou 13 vulnerabilidades e todas foram fechadas, cada uma com teste. O [API Shield](https://github.com/beladevduarte/api-shield) automatiza o OWASP API Top 10.
+- **Cibersegurança:** detecção e resposta no [Sentinel SOC](https://github.com/beladevduarte/sentinel-soc), inteligência de ameaças no [Threat Atlas](https://github.com/beladevduarte/threat-atlas) e auditoria de AWS e Terraform no [Cloud Sentinel](https://github.com/beladevduarte/cloud-sentinel).
+- **IA com limite:** no [Paga Pra Ver](https://github.com/beladevduarte/paga-pra-ver), a IA pede o Pix, mas quem decide é um código que nunca lê o documento.
+- **Tecnologia que protege a vida:** dados de saúde no [Fio Clínico](https://github.com/beladevduarte/fio-clinico) e ciência do oceano no [Ocean Eye](https://github.com/beladevduarte/ocean-eye-marine-intelligence).
 
 <img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 170 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
 
