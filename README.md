@@ -21,6 +21,7 @@ Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento d
 
 - **Segurança no código:** testo meus próprios sistemas. No [api-gestao-insumos](https://github.com/beladevduarte/api-gestao-insumos), o pentest achou 13 vulnerabilidades e todas foram fechadas, cada uma com teste. O [API Shield](https://github.com/beladevduarte/api-shield) automatiza o OWASP API Top 10.
 - **Cibersegurança:** detecção e resposta no [Sentinel SOC](https://github.com/beladevduarte/sentinel-soc), inteligência de ameaças no [Threat Atlas](https://github.com/beladevduarte/threat-atlas) e auditoria de AWS e Terraform no [Cloud Sentinel](https://github.com/beladevduarte/cloud-sentinel).
+- **Java e Kubernetes:** no [Nenhum Centavo](https://github.com/beladevduarte/nenhum-centavo), um operador derruba o banco com `kill -9` no meio das transferências e confere se algum centavo sumiu.
 - **IA com limite:** no [Paga Pra Ver](https://github.com/beladevduarte/paga-pra-ver), a IA pede o Pix, mas quem decide é um código que nunca lê o documento.
 - **Tecnologia que protege a vida:** dados de saúde no [Fio Clínico](https://github.com/beladevduarte/fio-clinico) e ciência do oceano no [Ocean Eye](https://github.com/beladevduarte/ocean-eye-marine-intelligence).
 
@@ -93,6 +94,23 @@ flowchart LR
 ```
 
 Entregue em pull requests revisáveis, com Docker Compose, quatro pipelines de CI e testes em xUnit, Vitest e pytest. Cada número na tela diz de onde veio, e o detector acústico aponta faixas de frequência, sem prometer identificar espécie.
+
+</details>
+
+<details>
+<summary><b>Teste de resistência: um banco em Java sob <code>kill -9</code></b></summary>
+<br />
+
+[nenhum-centavo](https://github.com/beladevduarte/nenhum-centavo) · Java 25, Spring Boot, PostgreSQL e um operador Kubernetes próprio
+
+| Ataque | Transferências confirmadas | Dinheiro sumido | Cobranças em dobro |
+| --- | ---: | ---: | ---: |
+| `kill -9` nos servidores | 39.373 | R$ 0,00 | 0 |
+| Pods apagados | 35.449 | R$ 0,00 | 0 |
+| `kill -9` no PostgreSQL | 151.596 | R$ 0,00 | 0 |
+| Versão com dois erros comuns, de controle | 56.221 | **R$ 1.070,24** | **41** |
+
+Os quatro ataques rodam em clusters de verdade no CI, e os números são [desta execução](https://github.com/beladevduarte/nenhum-centavo/actions/runs/51138625852). A versão de controle precisa reprovar: é ela que prova que o teste sabe achar o erro.
 
 </details>
 
