@@ -126,12 +126,14 @@ São 61 testes automatizados. Um deles simula quatro horas de operação, com tr
 
 | Ataque | Transferências confirmadas | Dinheiro sumido | Cobranças em dobro |
 | --- | ---: | ---: | ---: |
-| `kill -9` nos servidores | 39.373 | R$ 0,00 | 0 |
-| Pods apagados | 35.449 | R$ 0,00 | 0 |
-| `kill -9` no PostgreSQL | 151.596 | R$ 0,00 | 0 |
-| Versão com dois erros comuns, de controle | 56.221 | **R$ 1.070,24** | **41** |
+| `kill -9` nos servidores | 40.443 | R$ 0,00 | 0 |
+| Pods apagados | 32.689 | R$ 0,00 | 0 |
+| `kill -9` no PostgreSQL | 52.308 | R$ 0,00 | 0 |
+| Servidores congelados por 6 segundos | 31.433 | R$ 0,00 | 0 |
+| Pods do próprio operador apagados | 135.828 | R$ 0,00 | 0 |
+| Versão com dois erros comuns, de controle | 35.857 | **R$ 803,88** | **38** |
 
-Os quatro ataques rodam em clusters de verdade no CI, e os números são [desta execução](https://github.com/beladevduarte/nenhum-centavo/actions/runs/51138625852). A versão de controle precisa reprovar: é ela que prova que o teste sabe achar o erro.
+Os seis ataques rodam em clusters de verdade no CI, e os números são [desta execução](https://github.com/beladevduarte/nenhum-centavo/actions/runs/51859659943). A versão de controle precisa reprovar: é ela que prova que o teste sabe achar o erro.
 
 </details>
 
