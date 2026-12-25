@@ -21,6 +21,7 @@ Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento d
 
 - **Segurança no código:** testo meus próprios sistemas. No [api-gestao-insumos](https://github.com/beladevduarte/api-gestao-insumos), o pentest achou 13 vulnerabilidades e todas foram fechadas, cada uma com teste. O [API Shield](https://github.com/beladevduarte/api-shield) automatiza o OWASP API Top 10.
 - **Cibersegurança:** detecção e resposta no [Sentinel SOC](https://github.com/beladevduarte/sentinel-soc), inteligência de ameaças no [Threat Atlas](https://github.com/beladevduarte/threat-atlas) e auditoria de AWS e Terraform no [Cloud Sentinel](https://github.com/beladevduarte/cloud-sentinel).
+- **.NET com Angular em tempo real:** no [Rampa Certa](https://github.com/beladevduarte/rampa-certa), um motor em C# separa pacotes de um centro de distribuição e um painel feito para a correria mostra o que precisa de alguém.
 - **Java e Kubernetes:** no [Nenhum Centavo](https://github.com/beladevduarte/nenhum-centavo), um operador derruba o banco com `kill -9` no meio das transferências e confere se algum centavo sumiu.
 - **IA com limite:** no [Paga Pra Ver](https://github.com/beladevduarte/paga-pra-ver), a IA pede o Pix, mas quem decide é um código que nunca lê o documento.
 - **Tecnologia que protege a vida:** dados de saúde no [Fio Clínico](https://github.com/beladevduarte/fio-clinico) e ciência do oceano no [Ocean Eye](https://github.com/beladevduarte/ocean-eye-marine-intelligence).
@@ -59,7 +60,8 @@ Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento d
 </p>
 
 <p align="center">
-  <a href="https://beladevduarte.github.io/ocean-eye-marine-intelligence/"><b>Mergulhar na demonstração do Ocean Eye</b></a>
+  <a href="https://beladevduarte.github.io/ocean-eye-marine-intelligence/"><b>Mergulhar na demonstração do Ocean Eye</b></a> &nbsp;·&nbsp;
+  <a href="https://beladevduarte.github.io/rampa-certa/"><b>Ligar a esteira do Rampa Certa</b></a>
 </p>
 
 <details>
@@ -94,6 +96,25 @@ flowchart LR
 ```
 
 Entregue em pull requests revisáveis, com Docker Compose, quatro pipelines de CI e testes em xUnit, Vitest e pytest. Cada número na tela diz de onde veio, e o detector acústico aponta faixas de frequência, sem prometer identificar espécie.
+
+</details>
+
+<details>
+<summary><b>Corrente: triagem automática de pacotes em C#/.NET e Angular</b></summary>
+<br />
+
+[rampa-certa](https://github.com/beladevduarte/rampa-certa) · .NET 8, SignalR, EF Core, Angular 22 e Three.js · [demonstração no navegador](https://beladevduarte.github.io/rampa-certa/)
+
+<a href="https://beladevduarte.github.io/rampa-certa/"><img src="https://raw.githubusercontent.com/beladevduarte/rampa-certa/main/docs/esteira.jpg" width="100%" alt="Painel do Rampa Certa: esteira em 3D com 12 rampas, ritmo por hora e lista do que precisa de alguém" /></a>
+
+| Parte | O que faz |
+| --- | --- |
+| Motor em C# | Acha o destino pelo CEP, desvia o pacote e confere a rampa de novo no instante do desvio |
+| Tempo real | SignalR envia a situação da esteira cinco vezes por segundo |
+| Painel | Uma tarefa por vez, botão grande, cor sempre acompanhada de texto |
+| Demonstração | O mesmo motor em WebAssembly, sem servidor |
+
+São 61 testes automatizados. Um deles simula quatro horas de operação, com três sementes, e exige zero pacotes na rampa errada. A esteira é simulada.
 
 </details>
 
