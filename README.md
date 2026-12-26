@@ -187,11 +187,12 @@ Os seis ataques rodam em clusters de verdade no CI, e os números são [desta ex
 </details>
 
 <details>
-<summary><b>Mais projetos: Neural Rose e laboratórios AWS</b></summary>
+<summary><b>Mais projetos: Neural Rose, QA e laboratórios AWS</b></summary>
 <br />
 
 - **[Neural Rose](https://github.com/beladevduarte/neural-rose)**, hackathon WeHandle × PUC Campinas (jun. 2026): análise de risco de fornecedores com score explicável, projeção de 6 meses e simulador de cenários. Protótipo com empresas fictícias, [no ar](https://beladevduarte.github.io/neural-rose/).
-- **[Lambda e S3](https://github.com/beladevduarte/AWS-tarefas-automatizadas-lambda-s3)**: Lambda acionada por eventos do S3.
+- **[Projeto de QA](https://github.com/beladevduarte/Projeto-de-QA-Testes-de-Software)**: do requisito ao relatório de bug, com 16 casos automatizados em Playwright e uma [loja com seis defeitos](https://beladevduarte.github.io/Projeto-de-QA-Testes-de-Software/loja/?defeitos=todos) para encontrar.
+- **[Lambda e S3](https://github.com/beladevduarte/AWS-tarefas-automatizadas-lambda-s3)**: cada arquivo enviado ao S3 é registrado no DynamoDB, com CloudFormation e testes sem conta da AWS.
 - **Step Functions**: workflow automatizado.
 - **EC2, AMIs e snapshots** e **CloudFormation**: infraestrutura como código.
 
