@@ -190,7 +190,7 @@ Os seis ataques rodam em clusters de verdade no CI, e os números são [desta ex
 <summary><b>Mais projetos: Neural Rose e laboratórios AWS</b></summary>
 <br />
 
-- **[Neural Rose](https://github.com/beladevduarte/NEURAL_ROSE.md)**, hackathon WeHandle × PUC Campinas (jun. 2026): análise preditiva de fornecedores a partir do CNPJ, com score de 0 a 100 a partir de dados públicos, previsão de risco, simulação de cenários e alertas.
+- **[Neural Rose](https://github.com/beladevduarte/neural-rose)**, hackathon WeHandle × PUC Campinas (jun. 2026): análise de risco de fornecedores com score explicável, projeção de 6 meses e simulador de cenários. Protótipo com empresas fictícias, [no ar](https://beladevduarte.github.io/neural-rose/).
 - **[Lambda e S3](https://github.com/beladevduarte/AWS-tarefas-automatizadas-lambda-s3)**: Lambda acionada por eventos do S3.
 - **Step Functions**: workflow automatizado.
 - **EC2, AMIs e snapshots** e **CloudFormation**: infraestrutura como código.
