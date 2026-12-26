@@ -26,6 +26,16 @@ Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento d
 - **IA com limite:** no [Paga Pra Ver](https://github.com/beladevduarte/paga-pra-ver), a IA pede o Pix, mas quem decide é um código que nunca lê o documento.
 - **Tecnologia que protege a vida:** dados de saúde no [Fio Clínico](https://github.com/beladevduarte/fio-clinico) e ciência do oceano no [Ocean Eye](https://github.com/beladevduarte/ocean-eye-marine-intelligence).
 
+<details>
+<summary><b>In English</b></summary>
+<br />
+
+Junior full stack developer based in Itu, Brazil, with a degree in Systems Analysis and Development and professional experience building web applications, REST APIs and integrations. I work mainly with **C#/.NET, Angular, PostgreSQL and Python**, plus Java/Spring Boot, Docker and AWS.
+
+I am looking for a junior role in full stack, .NET back-end or application security. Good places to start: [Ocean Eye](https://github.com/beladevduarte/ocean-eye-marine-intelligence), marine monitoring with real data and offline field records; [Sentinel SOC](https://github.com/beladevduarte/sentinel-soc), detection and response; and [API Shield](https://github.com/beladevduarte/api-shield), an OWASP API Top 10 scanner. Most repositories are documented in Portuguese.
+
+</details>
+
 <img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 170 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
 
 <br />
@@ -62,6 +72,10 @@ Desenvolvedora **full stack júnior**, formada em **Análise e Desenvolvimento d
 <p align="center">
   <a href="https://beladevduarte.github.io/ocean-eye-marine-intelligence/"><b>Mergulhar na demonstração do Ocean Eye</b></a> &nbsp;·&nbsp;
   <a href="https://beladevduarte.github.io/rampa-certa/"><b>Ligar a esteira do Rampa Certa</b></a>
+  <br />
+  <a href="https://beladevduarte.github.io/sentinel-soc/"><b>Investigar um ataque no Sentinel SOC</b></a> &nbsp;·&nbsp;
+  <a href="https://beladevduarte.github.io/threat-atlas/"><b>Consultar um indicador no Threat Atlas</b></a> &nbsp;·&nbsp;
+  <a href="https://beladevduarte.github.io/forensic-lab/"><b>Abrir o caso do Forensic Lab</b></a>
 </p>
 
 <details>
@@ -96,6 +110,23 @@ flowchart LR
 ```
 
 Entregue em pull requests revisáveis, com Docker Compose, quatro pipelines de CI e testes em xUnit, Vitest e pytest. Cada número na tela diz de onde veio, e o detector acústico aponta faixas de frequência, sem prometer identificar espécie.
+
+</details>
+
+<details>
+<summary><b>Autópsia: o que uma revisão encontrou nos meus próprios projetos</b></summary>
+<br />
+
+Em dezembro de 2026, seis projetos passaram por uma revisão que procurava falha silenciosa: a que não quebra nada na tela e entrega um resultado errado. Cada pull request traz o defeito, a correção e o teste que o reproduz.
+
+| Projeto | O que acontecia | Onde |
+| --- | --- | --- |
+| Ocean Eye | Um texto longo demais travava a fila offline e segurava todos os registros seguintes | [PR 12](https://github.com/beladevduarte/ocean-eye-marine-intelligence/pull/12) |
+| Sentinel SOC | Um lote reenviado depois de uma queda de rede contava os mesmos eventos de novo | [PR 6](https://github.com/beladevduarte/sentinel-soc/pull/6) |
+| API Shield | Alvo fora do ar saía com nota A, porque nenhuma resposta também é nenhum achado | [PR 6](https://github.com/beladevduarte/api-shield/pull/6) |
+| Threat Atlas | Chave recusada pela fonte aparecia como "sem registro", como se o endereço estivesse limpo | [PR 6](https://github.com/beladevduarte/threat-atlas/pull/6) |
+| Cloud Sentinel | Falta de permissão para ler virava acusação de configuração errada | [PR 6](https://github.com/beladevduarte/cloud-sentinel/pull/6) |
+| Forensic Lab | A conclusão de um caso encerrado podia mudar sem registro na custódia | [PR 7](https://github.com/beladevduarte/forensic-lab/pull/7) |
 
 </details>
 
