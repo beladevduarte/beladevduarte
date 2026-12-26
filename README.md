@@ -76,6 +76,8 @@ I am looking for a junior role in full stack, .NET back-end or application secur
   <a href="https://beladevduarte.github.io/sentinel-soc/"><b>Investigar um ataque no Sentinel SOC</b></a> &nbsp;·&nbsp;
   <a href="https://beladevduarte.github.io/threat-atlas/"><b>Consultar um indicador no Threat Atlas</b></a> &nbsp;·&nbsp;
   <a href="https://beladevduarte.github.io/forensic-lab/"><b>Abrir o caso do Forensic Lab</b></a>
+  <br />
+  <a href="https://beladevduarte.github.io/fio-clinico/"><b>Conferir um laudo no Fio Clínico</b></a>
 </p>
 
 <details>
@@ -145,7 +147,7 @@ Em dezembro de 2026, seis projetos passaram por uma revisão que procurava falha
 | Painel | Uma tarefa por vez, botão grande, cor sempre acompanhada de texto |
 | Demonstração | O mesmo motor em WebAssembly, sem servidor |
 
-São 61 testes automatizados. Um deles simula quatro horas de operação, com três sementes, e exige zero pacotes na rampa errada. A esteira é simulada.
+São 70 testes automatizados (61 em C#, 9 no painel). Um deles simula quatro horas de operação, com três sementes, e exige zero pacotes na rampa errada. A esteira é simulada.
 
 </details>
 
