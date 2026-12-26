@@ -290,7 +290,7 @@ ${style}
 function monitor() {
   const W = 1200, H = 330;
   const rows = [
-    { lab: 'ECG II', col: C.g, val: '170', unit: 'testes automatizados', sub: 'xUnit · Vitest · JUnit', beat: 200, dur: 1.1,
+    { lab: 'ECG II', col: C.g, val: '215', unit: 'testes automatizados', sub: 'xUnit · Vitest · JUnit', beat: 200, dur: 1.1,
       d: (x) => `L${x + 40} 0 Q${x + 48} -8 ${x + 56} 0 L${x + 70} 0 L${x + 76} 8 L${x + 84} -40 L${x + 92} 16 L${x + 98} 0 L${x + 120} 0 Q${x + 135} -12 ${x + 150} 0 L${x + 200} 0` },
     { lab: 'PLETH', col: C.pink, val: '13 → 0', unit: 'vulnerabilidades', sub: 'achadas no pentest e fechadas', beat: 200, dur: 1.1,
       d: (x) => `C${x + 30} 0 ${x + 40} -30 ${x + 70} -30 C${x + 95} -30 ${x + 100} -8 ${x + 115} -10 C${x + 130} -12 ${x + 140} 0 ${x + 200} 0` },
@@ -331,7 +331,7 @@ function monitor() {
     <text x="${cx + 74}" y="${y + 4}" class="mono" font-size="10" fill="${C.dim}">${bit}${1 - bit}${bit}${bit}</text>`;
   }
   return `
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Sinais vitais: 170 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados">
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Sinais vitais: 215 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados">
 ${style}
 <defs><clipPath id="trilha"><rect x="${tx0}" y="40" width="${tx1 - tx0}" height="280"/></clipPath>${glowFilter('gm', 2)}</defs>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="14" fill="#04080c" stroke="${C.line}"/>
@@ -576,7 +576,7 @@ function abertura() {
   const FONTE = "'Franklin Gothic Medium', 'Franklin Gothic', 'News Gothic MT', 'Libre Franklin', 'Helvetica Neue', Arial, sans-serif";
   const paragrafos = [
     'Numa galáxia de APIs vulneráveis, uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz: Hackers do Bem, Cisco Ethical Hacker e OWASP.',
-    'Em C#/.NET e Angular, levou uma API até a produção com 170 testes automatizados e fechou, uma a uma, as 13 brechas encontradas no pentest.',
+    'Em C#/.NET e Angular, levou uma API até a produção com 215 testes automatizados e fechou, uma a uma, as 13 brechas encontradas no pentest.',
     'Agora ergue um SOC, um atlas de ameaças e um escudo para APIs, enquanto monitora a vida no oceano com dados reais....',
   ];
   const crawl = `
@@ -682,7 +682,7 @@ function abertura() {
       <animate attributeName="opacity" values=".35;.8;.35" dur="${6 + i}s" repeatCount="indefinite"/></path>`).join('');
 
   return `
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc("Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 170 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e monitora o oceano. Embaixo, o nome dela no horizonte, com dois sóis se pondo.")}">
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc("Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 215 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e monitora o oceano. Embaixo, o nome dela no horizonte, com dois sóis se pondo.")}">
 ${style}
 <defs>
   <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1">
@@ -797,7 +797,7 @@ function carreira() {
     ['2025', 'Cloud na prática', ['Bootcamp Code Girls AWS', 'Lambda, S3, Step Functions', 'e CloudFormation'], C.sun],
     ['mar – set 2026', 'Full Stack Júnior', ['contrato PJ', 'APIs REST, banco de dados', 'e interface'], C.g],
     ['jun 2026', 'Hackathon Neural Rose', ['WeHandle × PUC Campinas', 'risco de fornecedores', 'a partir do CNPJ'], C.lilac],
-    ['2026', 'API até produção', ['170 testes, pentest 13 → 0', 'JWT, CSP, Docker e CI', 'em C#/.NET e Angular'], C.pink],
+    ['2026', 'API até produção', ['215 testes, pentest 13 → 0', 'JWT, CSP, Docker e CI', 'em C#/.NET e Angular'], C.pink],
     ['2026', 'Formada em ADS', ['Faculdade CEUNSP', 'Hackers do Bem: Especialista', 'Cisco Ethical Hacker'], C.cyan],
     ['dez 2026', 'Projetos autorais', ['Ocean Eye, Sentinel SOC,', 'Threat Atlas e API Shield', 'tudo em PRs com CI'], C.g],
   ];

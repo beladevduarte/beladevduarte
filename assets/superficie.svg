@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1060" viewBox="0 0 1200 1060" role="img" aria-label="Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 170 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e monitora o oceano. Embaixo, o nome dela no horizonte, com dois sóis se pondo.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1060" viewBox="0 0 1200 1060" role="img" aria-label="Welcome to Isabela's Universe. No espaço, um letreiro conta a história: uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz (Hackers do Bem, Cisco Ethical Hacker, OWASP), levou uma API até a produção com 215 testes e fechou 13 brechas, e agora constrói um SOC, um atlas de ameaças, um escudo para APIs e monitora o oceano. Embaixo, o nome dela no horizonte, com dois sóis se pondo.">
 
 <style>
   .mono{font-family:ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, Menlo, monospace} .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .serif{font-family:Georgia, 'Times New Roman', serif}
@@ -155,7 +155,7 @@
     <div class="crawl">
       <p class="ep">EPISÓDIO XXVI</p>
       <p class="tt">A DESENVOLVEDORA</p>
-      <p>Numa galáxia de APIs vulneráveis, uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz: Hackers do Bem, Cisco Ethical Hacker e OWASP.</p><p>Em C#/.NET e Angular, levou uma API até a produção com 170 testes automatizados e fechou, uma a uma, as 13 brechas encontradas no pentest.</p><p>Agora ergue um SOC, um atlas de ameaças e um escudo para APIs, enquanto monitora a vida no oceano com dados reais....</p>
+      <p>Numa galáxia de APIs vulneráveis, uma desenvolvedora full stack de Itu estudou o lado sombrio para defender o lado da luz: Hackers do Bem, Cisco Ethical Hacker e OWASP.</p><p>Em C#/.NET e Angular, levou uma API até a produção com 215 testes automatizados e fechou, uma a uma, as 13 brechas encontradas no pentest.</p><p>Agora ergue um SOC, um atlas de ameaças e um escudo para APIs, enquanto monitora a vida no oceano com dados reais....</p>
     </div>
   </div>
 </foreignObject>

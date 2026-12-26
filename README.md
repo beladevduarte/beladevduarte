@@ -36,7 +36,7 @@ I am looking for a junior role in full stack, .NET back-end or application secur
 
 </details>
 
-<img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 170 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
+<img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 215 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
 
 <br />
 
@@ -177,7 +177,7 @@ Os seis ataques rodam em clusters de verdade no CI, e os números são [desta ex
 | Diagnóstico na entrada | Alta |
 | --- | --- |
 | Regras só na interface | Regras no servidor, erros em ProblemDetails |
-| Sem testes | 170 testes (123 na API, 47 no front), 100% das regras cobertas |
+| Sem testes | 215 testes (166 na API, 49 no front), 100% das regras cobertas |
 | Sem proteção | JWT, CORS, limite de requisições e CSP |
 | Pentest: 13 vulnerabilidades | Pentest: 0 abertas, cada correção com teste |
 | Rodava só na máquina | Docker e CI para API, front e imagem |
