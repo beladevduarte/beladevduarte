@@ -36,7 +36,7 @@ I am looking for a junior role in full stack, .NET back-end or application secur
 
 </details>
 
-<img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 215 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
+<img src="assets/sinais-vitais.svg" width="100%" alt="Sinais vitais: 217 testes automatizados, 13 vulnerabilidades encontradas e fechadas, 100% das regras cobertas, 2 livros publicados" />
 
 <br />
 
@@ -172,12 +172,12 @@ Os seis ataques rodam em clusters de verdade no CI, e os números são [desta ex
 <summary><b>Prontuário: API de gestão de insumos, de protótipo a produção</b></summary>
 <br />
 
-[api-gestao-insumos](https://github.com/beladevduarte/api-gestao-insumos) · C#/.NET com front-end em Angular
+[api-gestao-insumos](https://github.com/beladevduarte/api-gestao-insumos) · C#/.NET 10 com front-end em Angular
 
 | Diagnóstico na entrada | Alta |
 | --- | --- |
 | Regras só na interface | Regras no servidor, erros em ProblemDetails |
-| Sem testes | 215 testes (166 na API, 49 no front), 100% das regras cobertas |
+| Sem testes | 217 testes (168 na API, 49 no front), 100% das regras cobertas |
 | Sem proteção | JWT, CORS, limite de requisições e CSP |
 | Pentest: 13 vulnerabilidades | Pentest: 0 abertas, cada correção com teste |
 | Rodava só na máquina | Docker e CI para API, front e imagem |
