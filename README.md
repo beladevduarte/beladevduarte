@@ -134,7 +134,7 @@ Em dezembro de 2026, seis projetos passaram por uma revisão que procurava falha
 <summary><b>Corrente: triagem automática de pacotes em C#/.NET e Angular</b></summary>
 <br />
 
-[rampa-certa](https://github.com/beladevduarte/rampa-certa) · .NET 8, SignalR, EF Core, Angular 22 e Three.js · [demonstração no navegador](https://beladevduarte.github.io/rampa-certa/)
+[rampa-certa](https://github.com/beladevduarte/rampa-certa) · .NET 10, SignalR, EF Core, Angular 22 e Three.js · [demonstração no navegador](https://beladevduarte.github.io/rampa-certa/)
 
 <a href="https://beladevduarte.github.io/rampa-certa/"><img src="https://raw.githubusercontent.com/beladevduarte/rampa-certa/main/docs/esteira.jpg" width="100%" alt="Painel do Rampa Certa: esteira em 3D com 12 rampas, ritmo por hora e lista do que precisa de alguém" /></a>
 
