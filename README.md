@@ -192,8 +192,8 @@ Os seis ataques rodam em clusters de verdade no CI, e os números são [desta ex
 
 - **[Neural Rose](https://github.com/beladevduarte/NEURAL_ROSE.md)**, hackathon WeHandle × PUC Campinas (jun. 2026): análise preditiva de fornecedores a partir do CNPJ, com score de 0 a 100 a partir de dados públicos, previsão de risco, simulação de cenários e alertas.
 - **[Lambda e S3](https://github.com/beladevduarte/AWS-tarefas-automatizadas-lambda-s3)**: Lambda acionada por eventos do S3.
-- **[Step Functions](https://github.com/beladevduarte/AWS-Step-Functions-)**: workflow automatizado.
-- **[EC2, AMIs e snapshots](https://github.com/beladevduarte/aws-ec2-ami-snapshots-lab)** e **[CloudFormation](https://github.com/beladevduarte/AWS-CloudFormation)**: infraestrutura como código.
+- **Step Functions**: workflow automatizado.
+- **EC2, AMIs e snapshots** e **CloudFormation**: infraestrutura como código.
 
 </details>
 
