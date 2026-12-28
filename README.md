@@ -145,9 +145,12 @@ Em dezembro de 2026, seis projetos passaram por uma revisão que procurava falha
 | Motor em C# | Acha o destino pelo CEP, desvia o pacote e confere a rampa de novo no instante do desvio |
 | Tempo real | SignalR envia a situação da esteira cinco vezes por segundo |
 | Painel | Uma tarefa por vez, botão grande, cor sempre acompanhada de texto |
+| Análise | Mostra por que pacotes deram mais uma volta, com a rampa mais afetada e o que fazer |
+| Previsão | Estima quando cada gaiola enche: erro mediano perto de 20% em 702 previsões simuladas |
+| Manutenção | Avisa que o desviador está lento antes de falhar; no limite, a rampa para em vez de errar pacote |
 | Demonstração | O mesmo motor em WebAssembly, sem servidor |
 
-São 70 testes automatizados (61 em C#, 9 no painel). Um deles simula quatro horas de operação, com três sementes, e exige zero pacotes na rampa errada. A esteira é simulada.
+São 94 testes automatizados (83 em C#, 11 no painel). Um deles simula quatro horas de operação, com três sementes, e exige zero pacotes na rampa errada. A esteira é simulada.
 
 </details>
 
